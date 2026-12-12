@@ -1206,7 +1206,18 @@ footer{background:var(--navy3);padding:56px 64px 24px;}
     <h2 class="section-title">Актуално от <span class="accent">Академията</span></h2>
     <p class="section-sub">Статии, съвети и новини за педагогическите специалисти.</p>
   </div>
-  <div class="news-grid"><div class="news-card" onclick="openArticle('a7')">
+  <div class="news-grid"><div class="news-card" onclick="openArticle('a8')">
+  <div class="news-img" style="background-image:url('images/training-notebooklm-2026/notebooklm-essentials.jpg');background-size:cover;background-position:center;">
+    <span class="news-date">21 Ное 2026</span>
+  </div>
+  <div class="news-body">
+    <div class="news-cat">Проведено обучение</div>
+    <div class="news-title">NotebookLM Essentials: практически AI умения за учители</div>
+    <p class="news-exc">39 педагогически специалисти преминаха шестчасово практическо обучение и се научиха да създават учебни ресурси с NotebookLM: от проверени отговори до мини тестове.</p>
+  </div>
+  <div class="news-foot"><span class="read-more">Прочети →</span></div>
+</div>
+<div class="news-card" onclick="openArticle('a7')">
   <div class="news-img" style="background-image:url('images/training-debren-2026/photo1.jpg');background-size:cover;background-position:center top;">
     <span class="news-date">22 Май 2026</span>
   </div>
@@ -1567,6 +1578,70 @@ function sendForm(e){
 // ARTICLES
 
 const ART={
+a8:{cat:'Проведено обучение',title:'NotebookLM Essentials: практически AI умения за учители',meta:'21 Ное 2026 • Практическо обучение',body:`
+<div class="art-info-box">
+  <div class="art-info-item"><span class="art-info-label">Дата</span><span class="art-info-val">21 ноември 2026 г.</span></div>
+  <div class="art-info-item"><span class="art-info-label">Организация</span><span class="art-info-val">ID Development Academy</span></div>
+  <div class="art-info-item"><span class="art-info-label">Формат</span><span class="art-info-val">Практическо обучение</span></div>
+  <div class="art-info-item"><span class="art-info-label">Продължителност</span><span class="art-info-val">6 часа</span></div>
+  <div class="art-info-item"><span class="art-info-label">Участници</span><span class="art-info-val">39 педагогически специалисти</span></div>
+</div>
+
+<p>На <strong>21 ноември 2026 г.</strong> ID Development Academy проведе практическото обучение <strong>„NotebookLM Essentials: Практически AI умения за надграждане на преподавателската практика"</strong>. В него участваха 39 педагогически специалисти, които за шест часа извървяха пътя от първия клик до готов учебен ресурс, без да е нужен предварителен опит с изкуствен интелект.</p>
+
+<h2>Защо NotebookLM?</h2>
+<p>NotebookLM е инструмент на Google, който отговаря въз основа на документите, добавени от потребителя. Учителят качва учебен материал, задава въпрос и получава отговор с цитат към конкретното място в източника. Вместо да търси информация в дълъг PDF или да преписва важните части на ръка, той извлича нужното за минути и веднага проверява откъде идва всеки факт.</p>
+
+<div class="art-gallery">
+  <img src="images/training-notebooklm-2026/four-results.jpg" alt="Слайд: четирите резултата, които участниците създават по време на обучението" class="art-gallery-img">
+  <img src="images/training-notebooklm-2026/day-plan.jpg" alt="Слайд: план на деня — шест часа, седем етапа" class="art-gallery-img">
+</div>
+
+<h2>Как протече обучението</h2>
+<p>Обучението беше изградено изцяло около практиката, с ясен ритъм: <strong>гледам → правя → проверявам → продължавам</strong>. Обучителят показва стъпката, участниците я повтарят на своите устройства и сравняват резултата с примерния отговор.</p>
+<ul>
+  <li><strong>Първи бележник</strong> — създаване на работно пространство и добавяне на реален учебен документ</li>
+  <li><strong>Въпроси, таблици и цитати</strong> — конкретни заявки, извличане на данни в таблица и задължителна проверка на всеки отговор в източника</li>
+  <li><strong>Приложение в клас</strong> — въпроси за ученици по зададен текст и „изходен билет" за края на часа</li>
+  <li><strong>Работа с два документа</strong> — сравняване на източници и контрол върху това кои файлове използва системата</li>
+  <li><strong>Studio</strong> — генериране на тест и аудиообобщение, последвано от проверка на качеството</li>
+  <li><strong>Сигурност и самостоятелна работа</strong> — кои файлове е допустимо да се качват и финална задача от нулата, без помощ от обучителя</li>
+</ul>
+
+<h2>С какво си тръгнаха участниците</h2>
+<p>Обучението беше насочено към четири конкретни резултата, които всеки участник създава сам:</p>
+<ul>
+  <li>три проверени отговора с цитат към източника;</li>
+  <li>таблица с данни, извлечени от PDF документ;</li>
+  <li>мини тест за ученици по добавения текст;</li>
+  <li>запазена бележка, готова за използване в урок.</li>
+</ul>
+<p>Към тях участниците получиха и пет готови заявки, които могат да приложат още в следващия си учебен час.</p>
+
+<div class="art-gallery">
+  <img src="images/training-notebooklm-2026/teacher-editor.jpg" alt="Слайд: AI предлага, учителят решава" class="art-gallery-img">
+  <img src="images/training-notebooklm-2026/five-prompts.jpg" alt="Слайд: пет готови заявки за следващия учебен час" class="art-gallery-img">
+</div>
+
+<h2>AI предлага, учителят решава</h2>
+<p>Основен акцент през целия ден беше критичното отношение към резултата. Генерираният тест е само чернова, а учителят остава редакторът: той преценява верността на фактите, трудността на задачите и начина, по който ще работят учениците.</p>
+<blockquote>Отговорът не е доказателство. Доказателството е в източника.</blockquote>
+<p>Специално внимание беше отделено и на защитата на данните: в NotebookLM не се качват имена и лични данни на ученици, медицинска или финансова информация, нито поверителни документи.</p>
+
+<h2>Ползите за училищата</h2>
+<ul>
+  <li>По-бърза подготовка на въпроси, тестове и обобщения по собствените учебни материали</li>
+  <li>Проверими резултати, при които всеки отговор води до конкретно място в документа</li>
+  <li>Безопасна работа с данни още от първото упражнение</li>
+  <li>Умения, приложими още на следващия ден, без предварителна техническа подготовка</li>
+</ul>
+
+<p>Благодарим на всички 39 участници за доверието и съвместната работа!</p>
+<p>Искате обучението „NotebookLM Essentials" за вашия педагогически колектив? Пишете ни през <a onclick="go('contact')" style="color:var(--gold);font-weight:700;text-decoration:underline;cursor:pointer;">страницата за контакт</a>, за да обсъдим провеждането му във вашето училище или организация.</p>
+<div style="margin-top:28px;text-align:center;">
+  <button class="btn-navy" onclick="go('contact')">Свържете се с нас →</button>
+</div>
+`},
 a7:{cat:'Проведено обучение',title:'Съвременни технологии за преподаване — ОбУ „Св. Климент Охридски", с. Дебрен',meta:'22 Май 2026 • Вътрешно-училищна квалификация',body:`
 <div class="art-info-box">
   <div class="art-info-item"><span class="art-info-label">Дата</span><span class="art-info-val">22 май 2026 г.</span></div>
